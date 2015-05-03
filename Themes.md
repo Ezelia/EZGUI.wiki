@@ -1,3 +1,5 @@
+**(work in progress)**
+
 EZGUI themes are implemented in JSON format .
 they are composed of 
 * A configuration section, where all theme specific parameters are defined.
