@@ -56,3 +56,18 @@ then we have three skins : Window, Button and bluebutton.
 since Window and Button are also the names of EZGUI components, those skins will be used as default Window and Button skins... but the user can explicitly specify the skin he want to use for a given component. 
 for example you can declare a Button component and tell EZGUI to use bluebutton as skin instead of the default Button skin.
 
+
+# Skin properties
+
+| Skin property     | Type                          | Description  |
+| ----------------- |:-----------------------------:| ------------:|
+|                   | [Theme image](#themeImage)  | |
+|                   |                               | |
+|                   |                               | |
+
+
+
+
+## <a name="themeImage"></a> Theme image ##
+
+
