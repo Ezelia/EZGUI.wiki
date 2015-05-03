@@ -11,3 +11,13 @@ GUI properties are of three types :
  * Theme properties : all properties defined in the theme skin can be overriden, for example if you have a set of buttons and want to use a custom image for one of them (instead of default theme visuals) you can override the image property.
 
 
+Common properties
+ * **id** _(string)_ : The identifier of the component, should be unique. if defined, it'll give you access to your component throught EZGUI.components namespace. for example if you used 'myButton' as id you can access it throught EZGUI.components.myButton.
+
+* **component** _(string)_ : The name of GUI component, available components are : Window, Layout, List, Button, Label, Slider, Checkbox, Radio, Header ...etc **Note** the component names are case sensitive.
+
+* **position** _(coords)_ : This can be a json object defining x and y coords, or a string defining relative positions, examples of valid values : {x:10, y:-20}, {x:0, y:20}, 'center', 'top left', 'bottom right', 'bottom center', 'center right'
+
+* **width** _(number)__ : the GUI element width
+ 
+* **height** _(number)__ : the GUI element height
