@@ -70,11 +70,20 @@ if those resources are already loaded by the default Pixi or Phaser loader, you'
 # Default section
 
 # Skin properties
+* **scale* _(number)_ : define the scale of theme images, this allow you to get cross-platform hight quality graphics by using high resolution images for themes and scaling them down.
+ 
 * **padding** _(number)_ : The padding property is used by container components like Window or List, it specify the distance from border from which the children components are cropped. for example if you use a large border in your theme, you don't want the component to apear in top of it, in this case, you need to increase padding value .
+
+* **bg** _([Theme image](#ThemeImageType))_ : the image used to fill the background.
+
+* **corner** _([Theme image](#ThemeImageType))_ : the image used for all corners, the specified image should be the top left corner one, EZGUI will rotate it to get other corners. this property is overriden by corner-* properties.
+
+* **corner-tl** _([Theme image](#ThemeImageType))_ : same as corner, but is specific to top left side.
+ 
 
 | Skin property     | Type                            | Description  |
 | ----------------- |:-------------------------------:| ------------:|
-|                   | [Theme image](#ThemeImageType)  | |
+|                   |   | |
 |                   |                                 | |
 |                   |                                 | |
 
