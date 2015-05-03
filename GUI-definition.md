@@ -1,3 +1,5 @@
+**(work in progress)**
+
 A GUI is defined with a JSON object.
 
 The definition describe GUI object properties and visual aspect.
