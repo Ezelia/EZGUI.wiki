@@ -57,6 +57,16 @@ since Window and Button are also the names of EZGUI components, those skins will
 for example you can declare a Button component and tell EZGUI to use bluebutton as skin instead of the default Button skin.
 
 
+# Configuration section
+The configuration section is a special theme entry named __config__ 
+in the current version it's only used to define the theme name and resources
+theme resources can be atlases, textures or bitmap fonts, if some resources are defined EZGUI will make sure that they are ready before applying the theme to a component.
+if those resources are already loaded by the default Pixi or Phaser loader, you'll not have to declare them here. bu for organization and to make your GUI totally independent from the game, it's recommended to store theme specific resources under the theme folder, and declare them using config resources section.
+
+
+
+# Default section
+
 # Skin properties
 
 | Skin property     | Type                            | Description  |
