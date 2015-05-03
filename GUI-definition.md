@@ -16,8 +16,27 @@ GUI properties are of three types :
 
 * **component** _(string)_ : The name of GUI component, available components are : Window, Layout, List, Button, Label, Slider, Checkbox, Radio, Header ...etc **Note** the component names are case sensitive.
 
+* **skin** _(string)_ : This property allow you to override the default skin of a component, for example, by default, if you define a component as 'Button' in component property, it'll use 'Button' skin by default, if you explicitly specify a skin, it'll be used instead. the skin can be defined in the used theme, or as an override to the theme (see Theme skin override).
+
 * **position** _(coords)_ : This can be a json object defining x and y coords, or a string defining relative positions, examples of valid values : {x:10, y:-20}, {x:0, y:20}, 'center', 'top left', 'bottom right', 'bottom center', 'center right'
 
 * **width** _(number)_ : the GUI element width
  
 * **height** _(number)_ : the GUI element height
+
+
+# Specific component properties
+
+## Window component
+
+
+## List component
+
+## Button component
+
+## Checkbox component
+
+## Radio component
+
+## Slider component
+
