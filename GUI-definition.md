@@ -16,6 +16,8 @@ GUI properties are of three types :
 
 * **component** _(string)_ : The name of GUI component, available components are : Window, Layout, List, Button, Label, Slider, Checkbox, Radio, Header ...etc **Note** the component names are case sensitive.
 
+* **draggable** _(boolean)_ : if true the component will be draggable, **note** that each component can define its own drag behaviour, this will only tell the component that drag feature is enabled.
+
 * **skin** _(string)_ : This property allow you to override the default skin of a component, for example, by default, if you define a component as 'Button' in component property, it'll use 'Button' skin by default, if you explicitly specify a skin, it'll be used instead. the skin can be defined in the used theme, or as an override to the theme (see Theme skin override).
 
 * **position** _(coords)_ : This can be a json object defining x and y coords, or a string defining relative positions, examples of valid values : {x:10, y:-20}, {x:0, y:20}, 'center', 'top left', 'bottom right', 'bottom center', 'center right'
@@ -28,15 +30,26 @@ GUI properties are of three types :
 # Specific component properties
 
 ## Window component
-
+* **layout** _(array of two values)_ : this property define the grid layout of the component, a layout of [2, 3] tell the component to place children in a grid of 2 horizontal elements by 3 vertical elements.
+* **children** _(array of components)_ : each child is a json component definition, they are placed according to the specified layout.  
+* **header** _(json component definition)_ : if specified, the window will have a header with the properties defined here, if the Window is draggable, it'll become draggable only from the header.
 
 ## List component
+* **dragX** _(boolean)_ : if false, the list children will scroll vertically
+* **dragY** _(boolean)_ : if false, the list children will scroll horizontally
+* **layout** _(array of two values)_ : same as Window layout property.
+* **children** _(array of components)_ :same as Window children property.
 
 ## Button component
 
 ## Checkbox component
+* **checked** _(boolean)_ : set checked status of the checkbox
 
 ## Radio component
+* **group** _(string or number)_ : define the groupe name of the radio button, within a given group, only one radio can be checked.
+* **checked** _(boolean)_ : same as Checkbox checked property but with the group constraint.
+
 
 ## Slider component
+* **slide** _(json component definition)_ : define the slide element
 
