@@ -70,6 +70,7 @@ if those resources are already loaded by the default Pixi or Phaser loader, you'
 # Default section
 
 # Skin properties
+* **padding** _(number)_ : The padding property is used by container components like Window or List, it specify the distance from border from which the children components are cropped. for example if you use a large border in your theme, you don't want the component to apear in top of it, in this case, you need to increase padding value .
 
 | Skin property     | Type                            | Description  |
 | ----------------- |:-------------------------------:| ------------:|
