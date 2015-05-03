@@ -68,9 +68,13 @@ if those resources are already loaded by the default Pixi or Phaser loader, you'
 
 
 # Default section
+The default section is a skin (see Skin properties bellow) having 'default' as name.
+it defines the skin to which the gui will fallback if id don't find a user specified skin name, or a missing property.
+for example, in the default section you can define the default font properties, which will be shared by all components, then you can override them in each component.
+
 
 # Skin properties
-* **scale* _(number)_ : define the scale of theme images, this allow you to get cross-platform hight quality graphics by using high resolution images for themes and scaling them down.
+* **scale** _(number)_ : define the scale of theme images, this allow you to get cross-platform hight quality graphics by using high resolution images for themes and scaling them down.
  
 * **padding** _(number)_ : The padding property is used by container components like Window or List, it specify the distance from border from which the children components are cropped. for example if you use a large border in your theme, you don't want the component to apear in top of it, in this case, you need to increase padding value .
 
