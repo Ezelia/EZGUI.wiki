@@ -18,6 +18,6 @@ Common properties
 
 * **position** _(coords)_ : This can be a json object defining x and y coords, or a string defining relative positions, examples of valid values : {x:10, y:-20}, {x:0, y:20}, 'center', 'top left', 'bottom right', 'bottom center', 'center right'
 
-* **width** _(number)__ : the GUI element width
+* **width** _(number)_ : the GUI element width
  
-* **height** _(number)__ : the GUI element height
+* **height** _(number)_ : the GUI element height
