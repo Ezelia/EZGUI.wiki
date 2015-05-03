@@ -61,13 +61,13 @@ for example you can declare a Button component and tell EZGUI to use bluebutton 
 
 | Skin property     | Type                          | Description  |
 | ----------------- |:-----------------------------:| ------------:|
-|                   | [Theme image](#themeImage)  | |
+|                   | [Theme image](#Theme image)  | |
 |                   |                               | |
 |                   |                               | |
 
 
 
 
-## <a name="themeImage"></a> Theme image ##
+## Theme image
 
 
