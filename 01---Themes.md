@@ -106,6 +106,8 @@ for example, in the default section you can define the default font properties, 
 
 * **line-l** _([Theme image](#ThemeImageType))_ : same as line, but is specific to left side.
 
+* **transparent** _(boolean)_ : if false will not draw the component, text and children are not affected.
+
 * **checkmark** _(image)_ : for components supporting a "checked" state like Checkboxes or Radios, this property define the image added on top of the component when it is checked.
 
 
