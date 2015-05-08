@@ -7,7 +7,8 @@ contributions are welcome.
 also feel free to open issues if you encounter problem using EZGUI.
 
 
-What's EZGUI
+# What's EZGUI
+
 EZGUI is a game GUI library aiming to simplify the GUI creation by separating the GUI description from game code, and providing GUI components and kits to simplify the UI creation.
 
 All gui stuff (Themes and description) are defined in a JSON format.
