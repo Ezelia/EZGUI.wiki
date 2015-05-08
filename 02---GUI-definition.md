@@ -22,6 +22,8 @@ GUI properties are of three types :
 
 * **position** _(coords)_ : This can be a json object defining x and y coords, or a string defining relative positions, examples of valid values : {x:10, y:-20}, {x:0, y:20}, 'center', 'top left', 'bottom right', 'bottom center', 'center right'
 
+* **z** _(number)_ : this is the equivalent of z-index in CSS, it's mainly used to correctly detect the GUI events in some situation. for example if you have a transparent (or partially masked) GUI component on top of a visible GUI component, the transparent component will still catch the event. to prevent this, you can force the event priority by giving a higher z index.
+
 * **width** _(number)_ : the GUI element width
  
 * **height** _(number)_ : the GUI element height
