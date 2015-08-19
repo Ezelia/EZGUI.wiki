@@ -45,13 +45,14 @@ GUI properties are of three types :
 ## Button component
 
 ## Checkbox component
-* **checked** _(boolean)_ : set checked status of the checkbox
+* **checked** _(boolean)_ : set checked status of the checkbox.
 
 ## Radio component
 * **group** _(string or number)_ : define the groupe name of the radio button, within a given group, only one radio can be checked.
 * **checked** _(boolean)_ : same as Checkbox checked property but with the group constraint.
 
-
 ## Slider component
 * **slide** _(json component definition)_ : define the slide element
 
+## Input component
+* **text** _(string)_ : set the default text to be populated in the input field.
