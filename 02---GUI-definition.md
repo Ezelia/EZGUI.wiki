@@ -28,6 +28,7 @@ GUI properties are of three types :
  
 * **height** _(number)_ : the GUI element height
 
+* **padding** _(number)_ : spacing
 
 # Specific component properties
 
@@ -35,6 +36,8 @@ GUI properties are of three types :
 * **layout** _(array of two values)_ : this property define the grid layout of the component, a layout of [2, 3] tell the component to place children in a grid of 2 horizontal elements by 3 vertical elements.
 * **children** _(array of components)_ : each child is a json component definition, they are placed according to the specified layout.  
 * **header** _(json component definition)_ : if specified, the window will have a header with the properties defined here, if the Window is draggable, it'll become draggable only from the header.
+
+## Layout component
 
 ## List component
 * **dragX** _(boolean)_ : if false, the list children will scroll vertically
