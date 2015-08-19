@@ -38,6 +38,10 @@ GUI properties are of three types :
 * **header** _(json component definition)_ : if specified, the window will have a header with the properties defined here, if the Window is draggable, it'll become draggable only from the header.
 
 ## Layout component
+Nothing
+
+## Header component
+Nothing
 
 ## List component
 * **dragX** _(boolean)_ : if false, the list children will scroll vertically
