@@ -3,16 +3,16 @@
 A GUI is defined with a JSON object.
 
 The definition describe GUI object properties and visual aspect.
-it also difine the children components.
+it also defines the children components.
 
 GUI properties are of three types : 
  * Common GUI properties : those properties are shared by all EZGUI components, for example : id, position, width, height ...etc
  * Specific component properties : some EZGUI components need special properties, they are only used by the given component, if used with other component they'll be ignored.
- * Theme properties : all properties defined in the theme skin can be overriden, for example if you have a set of buttons and want to use a custom image for one of them (instead of default theme visuals) you can override the image property.
+ * Theme properties : all properties defined in the theme skin can be overridden, for example if you have a set of buttons and want to use a custom image for one of them (instead of default theme visuals) you can override the image property.
 
 
 # Common properties
- * **id** _(string)_ : The identifier of the component, should be unique. if defined, it'll give you access to your component throught EZGUI.components namespace. for example if you used 'myButton' as id you can access it throught EZGUI.components.myButton.
+ * **id** _(string)_ : The identifier of the component, should be unique. if defined, it'll give you access to your component through EZGUI.components namespace. for example if you used 'myButton' as id you can access it through EZGUI.components.myButton.
 
 * **component** _(string)_ : The name of GUI component, available components are : Window, Layout, List, Button, Label, Slider, Checkbox, Radio, Header ...etc **Note** the component names are case sensitive.
 
