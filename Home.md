@@ -1,22 +1,22 @@
-This wiki contain documentation about EZGUI.
+This wiki contains documentation about EZGUI.
 
-it's still incomplete, and will be updated gradually.
+It's still incomplete, and will be updated gradually.
 
-contributions are welcome.
+Contributions are welcome.
 
-also feel free to open issues if you encounter problem using EZGUI.
+Also, feel free to open issues if you encounter problem using EZGUI.
 
 
 # What's EZGUI
 
-EZGUI is a game GUI library aiming to simplify the GUI creation by separating the GUI description from game code, and providing GUI components and kits to simplify the UI creation.
+EZGUI is a game GUI library aiming to simplify GUI creation by separating the GUI description from game code, and providing GUI components and kits to simplify the UI creation.
 
-All gui stuff (Themes and description) are defined in a JSON format.
+All GUI stuff (themes and description) are defined in a JSON format.
 
-the library provide many GUI basic components : Window, Button, Slider, Checkbox, Radio, List ...etc  and more to come 
+The library provides many GUI basic components : Window, Button, Slider, Checkbox, Radio, List ...etc  and more to come 
 
-it'll also provide game kits : a game kit is mainly a composite component dedicated to one purpose with a simplified JSON definition. 
-for now there is only one kit (tha MainScreen kit) which provide a component to show a game main screen with logo and buttons. you can create such screen by defining a complex GUI composed of a window + layout + image + buttons, then bind events to each button ...etc 
-with the main screen kit, you have a simple JSON definition providing click events to each button.
+It'll also provide game kits: a game kit is mainly a composite component dedicated to one purpose with a simplified JSON definition.
 
-more game kits will be added : Level screen, Score screen, Social screens ...etc
+For now there is only one kit (the MainScreen kit) which provides a component to show a game main screen with a logo and buttons. You can create such screen by defining a complex GUI composed of a window + layout + image + buttons, then bind events to each button ...etc. With the MainScreen kit, you have a simple JSON definition providing click events to each button.
+
+More game kits will be added: Level screen, Score screen, Social screens ...etc
